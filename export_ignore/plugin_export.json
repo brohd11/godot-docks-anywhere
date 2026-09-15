@@ -9,7 +9,8 @@
 				"file_extensions": [],
 				"files": []
 			},
-			"export_folder": "bottom-panel-mod{{version=bottom_panel_mod}}/bottom_panel_mod",
+			"export_name": "bottom-panel-mod{{version=bottom_panel_mod}}",
+			"export_folder": "addons/bottom_panel_mod",
 			"other_transfers": [],
 			"parser_overide_settings": {
 				"parse_cs": {
