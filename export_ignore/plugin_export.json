@@ -58,6 +58,6 @@
 		}
 	},
 	"plugin_folder": "BottomPanelMod{{version=bottom_panel_mod}}",
-	"post_script": "res://addons/bottom_panel_mod/export_ignore/pre_post_export.gd",
-	"pre_script": "res://addons/bottom_panel_mod/export_ignore/pre_post_export.gd"
+	"post_script": "",
+	"pre_script": ""
 }
